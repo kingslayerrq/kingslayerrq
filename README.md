@@ -24,7 +24,7 @@ I'm a Master of Engineering student in **Game Design, Development & Innovation a
 
 ## 🍸 On the menu
 
-Four projects, click one to open it. The rest are on the [full menu](https://kingslayerrq.github.io/projects.html).
+Five projects, click one to open it. The rest are on the [full menu](https://kingslayerrq.github.io/projects.html).
 
 <details open>
 <summary><b>🃏 Slay the Spire Clone</b> · Unity 6 · C#</summary>
@@ -54,6 +54,16 @@ A poker roguelike study: rank and suit hand evaluation, coroutine-staged scoring
 Watch prisoners through surveillance feeds by day, defend the camera room at night. Lead programmer on a team of three: ScriptableObject prisoner actions, per-day schedules and evidence, night attack routes, a save system, and a PS1-style post-process render feature.
 
 **[Source →](https://github.com/kingslayerrq/Booomjam2026)**
+</details>
+
+<details>
+<summary><b>📦 Sokoban TUI</b> · C++17 · ncurses</summary>
+<br />
+<a href="https://kingslayerrq.github.io/sokoban-tui.html"><img src="https://kingslayerrq.github.io/assets/sokoban-tui.png" alt="Sokoban play screen in a terminal: an ASCII board with the player, one crate on its goal and one still to push" width="640" /></a>
+
+Terminal Sokoban, started as the final project for a C++ course at Duke: game rules in a library with no terminal code, unlimited undo on a hand-written linked-stack template, screens as a small state machine, and saves stored as move replays that are checked on load. CI builds Linux, macOS, and Windows.
+
+**[Read the write-up →](https://kingslayerrq.github.io/sokoban-tui.html)** · [Source](https://github.com/kingslayerrq/sokoban-tui) · [Download](https://github.com/kingslayerrq/sokoban-tui/releases)
 </details>
 
 <details>
