@@ -106,17 +106,17 @@ A full-stack platform for publishing and discovering games: React client, Expres
 <br />
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-647%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-651%20hrs%2056%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-123%20hrs%2026%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-124%20hrs%2052%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 807.4 kB Used in GitHub's Storage 
+> 📦 807.5 kB Used in GitHub's Storage 
  > 
-> 🏆 1,041 Contributions in the Year 2026
+> 🏆 1,051 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -127,21 +127,21 @@ A full-stack platform for publishing and discovering games: React client, Expres
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1295 commits        ██████░░░░░░░░░░░░░░░░░░░   25.41 % 
-🌆 Daytime                1397 commits        ███████░░░░░░░░░░░░░░░░░░   27.41 % 
-🌃 Evening                1982 commits        ██████████░░░░░░░░░░░░░░░   38.89 % 
-🌙 Night                  423 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.30 % 
+🌞 Morning                1305 commits        ██████░░░░░░░░░░░░░░░░░░░   25.53 % 
+🌆 Daytime                1401 commits        ███████░░░░░░░░░░░░░░░░░░   27.41 % 
+🌃 Evening                1982 commits        ██████████░░░░░░░░░░░░░░░   38.78 % 
+🌙 Night                  423 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.28 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   893 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.52 % 
-Tuesday                  499 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.79 % 
-Wednesday                639 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.54 % 
-Thursday                 1038 commits        █████░░░░░░░░░░░░░░░░░░░░   20.36 % 
-Friday                   737 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.46 % 
-Saturday                 623 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
-Sunday                   668 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
+Monday                   907 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.75 % 
+Tuesday                  499 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
+Wednesday                639 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+Thursday                 1038 commits        █████░░░░░░░░░░░░░░░░░░░░   20.31 % 
+Friday                   737 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.42 % 
+Saturday                 623 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
+Sunday                   668 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
 ```
 
 
@@ -151,50 +151,50 @@ Sunday                   668 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-C++                      16 hrs 42 mins      ███████████████░░░░░░░░░░   60.74 % 
-Markdown                 4 hrs 21 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.85 % 
-Python                   1 hr 57 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
-JavaScript               1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 % 
-Other                    52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
+C++                      17 hrs 29 mins      ███████████████░░░░░░░░░░   59.31 % 
+Markdown                 4 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
+Python                   2 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.01 % 
+Other                    1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
+JavaScript               1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
 
 🔥 Editors: 
-VS Code                  20 hrs 8 mins       ██████████████████░░░░░░░   73.20 % 
-Claude Code              3 hrs 57 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.39 % 
-Codex Vscode             3 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
+VS Code                  20 hrs 36 mins      █████████████████░░░░░░░░   69.84 % 
+Claude Code              4 hrs 43 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.00 % 
+Codex Vscode             4 hrs 10 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
 
 🐱‍💻 Projects: 
-rq23-assignments         14 hrs 18 mins      █████████████░░░░░░░░░░░░   51.99 % 
-sokoban-tui              3 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.47 % 
-ca                       3 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
-Heritage                 2 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.78 % 
-https-mihoyo-gamer-github41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
+rq23-assignments         14 hrs 18 mins      ████████████░░░░░░░░░░░░░   48.49 % 
+sokoban-tui              4 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
+Heritage                 3 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
+ca                       3 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.12 % 
+https-mihoyo-gamer-github41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
 
 💻 Operating System: 
-Windows                  27 hrs 29 mins      █████████████████████████   99.89 % 
-Mac                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+Windows                  29 hrs 28 mins      █████████████████████████   99.90 % 
+Mac                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 17 mins (44.69%)
+⏱ AI Coding Time: 13 hrs 54 mins (47.13%)
 
-✍️ 23,585 lines written by AI, 1,768 lines written by hand (93.03% AI-written)
+✍️ 24,667 lines written by AI, 1,807 lines written by hand (93.17% AI-written)
 
-🔤 8,436,988 Input Tokens, 1,589,984 Output Tokens
+🔤 9,172,546 Input Tokens, 1,713,564 Output Tokens
 
-💵 $324.39 Estimated AI Cost This Week
+💵 $349.09 Estimated AI Cost This Week
 
-🧠 93 AI Sessions, 251 AI Prompts
+🧠 99 AI Sessions, 275 AI Prompts
 
-GPT                      18,025 lines        ███████████████████░░░░░░   76.02 % 
-Fable                    5,686 lines         ██████░░░░░░░░░░░░░░░░░░░   23.98 % 
+GPT                      18,801 lines        ███████████████████░░░░░░   75.76 % 
+Fable                    6,016 lines         ██████░░░░░░░░░░░░░░░░░░░   24.24 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 93.03% of written lines came from AI
-📄 Detailed Prompter — average 563 characters per prompt
+🤖 AI-Driven — 93.17% of written lines came from AI
+📄 Detailed Prompter — average 534 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 8.27% of changed lines were hand-edited
+🚀 High AI Trust — 8.09% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C#** 
@@ -214,7 +214,7 @@ HTML                     1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/kingslayerrq/kingslayerrq/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 00:32:52 UTC
+ Last Updated on 08/12/2026 06:14:53 UTC
 <!--END_SECTION:waka-->
 
 </details>
