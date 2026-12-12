@@ -106,17 +106,17 @@ A full-stack platform for publishing and discovering games: React client, Expres
 <br />
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-661%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-666%20hrs%2046%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-132%20hrs%2037%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-137%20hrs%2054%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 808.5 kB Used in GitHub's Storage 
+> 📦 808.7 kB Used in GitHub's Storage 
  > 
-> 🏆 1,089 Contributions in the Year 2026
+> 🏆 1,099 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -127,21 +127,21 @@ A full-stack platform for publishing and discovering games: React client, Expres
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1333 commits        ██████░░░░░░░░░░░░░░░░░░░   25.89 % 
-🌆 Daytime                1408 commits        ███████░░░░░░░░░░░░░░░░░░   27.35 % 
-🌃 Evening                1984 commits        ██████████░░░░░░░░░░░░░░░   38.54 % 
-🌙 Night                  423 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
+🌞 Morning                1341 commits        ██████░░░░░░░░░░░░░░░░░░░   26.00 % 
+🌆 Daytime                1410 commits        ███████░░░░░░░░░░░░░░░░░░   27.34 % 
+🌃 Evening                1984 commits        ██████████░░░░░░░░░░░░░░░   38.46 % 
+🌙 Night                  423 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   907 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.62 % 
-Tuesday                  513 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.97 % 
-Wednesday                650 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.63 % 
-Thursday                 1050 commits        █████░░░░░░░░░░░░░░░░░░░░   20.40 % 
-Friday                   737 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.32 % 
-Saturday                 623 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.10 % 
-Sunday                   668 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.98 % 
+Monday                   907 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.58 % 
+Tuesday                  513 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
+Wednesday                650 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.60 % 
+Thursday                 1050 commits        █████░░░░░░░░░░░░░░░░░░░░   20.36 % 
+Friday                   747 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.48 % 
+Saturday                 623 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.08 % 
+Sunday                   668 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.95 % 
 ```
 
 
@@ -151,61 +151,61 @@ Sunday                   668 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-C++                      10 hrs 32 mins      █████████████░░░░░░░░░░░░   50.10 % 
-Markdown                 2 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.71 % 
-JavaScript               2 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.35 % 
-Python                   2 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.05 % 
-Other                    1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
+C++                      7 hrs 46 mins       ████████░░░░░░░░░░░░░░░░░   30.89 % 
+Markdown                 5 hrs 38 mins       ██████░░░░░░░░░░░░░░░░░░░   22.41 % 
+Python                   4 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.54 % 
+JavaScript               2 hrs 27 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.79 % 
+Other                    1 hr 51 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.37 % 
 
 🔥 Editors: 
-VS Code                  10 hrs 11 mins      ████████████░░░░░░░░░░░░░   48.43 % 
-Claude Code              5 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   25.68 % 
-Rider                    3 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.78 % 
-Codex Vscode             1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.11 % 
+Claude Code              9 hrs 35 mins       ██████████░░░░░░░░░░░░░░░   38.05 % 
+VS Code                  7 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   28.92 % 
+Rider                    6 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   24.79 % 
+Codex Vscode             2 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
 
 🐱‍💻 Projects: 
-sokoban-tui              7 hrs 41 mins       █████████░░░░░░░░░░░░░░░░   36.60 % 
-Heritage                 6 hrs 12 mins       ███████░░░░░░░░░░░░░░░░░░   29.48 % 
-rq23-assignments         4 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   20.07 % 
-socials                  55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
-ReproCapsule             33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.68 % 
+Heritage                 9 hrs 4 mins        █████████░░░░░░░░░░░░░░░░   36.05 % 
+sokoban-tui              7 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   31.47 % 
+Heritage_Workspace       3 hrs 54 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.49 % 
+socials                  1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.96 % 
+rq23-assignments         52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
 
 💻 Operating System: 
-Windows                  17 hrs 47 mins      █████████████████████░░░░   84.60 % 
-Mac                      3 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.40 % 
+Windows                  21 hrs 55 mins      ██████████████████████░░░   87.07 % 
+Mac                      3 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.93 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 27 mins (59.24%)
+⏱ AI Coding Time: 18 hrs 29 mins (73.45%)
 
-✍️ 19,108 lines written by AI, 763 lines written by hand (96.16% AI-written)
+✍️ 23,505 lines written by AI, 456 lines written by hand (98.1% AI-written)
 
-🔤 8,411,422 Input Tokens, 1,684,333 Output Tokens
+🔤 11,303,286 Input Tokens, 2,314,237 Output Tokens
 
-💵 $359.38 Estimated AI Cost This Week
+💵 $446.43 Estimated AI Cost This Week
 
-🧠 58 AI Sessions, 208 AI Prompts
+🧠 69 AI Sessions, 226 AI Prompts
 
-GPT                      13,397 lines        █████████████████░░░░░░░░   69.41 % 
-Fable                    5,905 lines         ████████░░░░░░░░░░░░░░░░░   30.59 % 
+GPT                      13,892 lines        ███████████████░░░░░░░░░░   58.58 % 
+Fable                    9,822 lines         ██████████░░░░░░░░░░░░░░░   41.42 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.16% of written lines came from AI
-📄 Detailed Prompter — average 598 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 4.68% of changed lines were hand-edited
+🤖 AI-Driven — 98.1% of written lines came from AI
+📄 Detailed Prompter — average 1,344 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 2.29% of changed lines were hand-edited
 ```
 
 **I Mostly Code in C#** 
 
 ```text
-C#                       14 repos            ██████░░░░░░░░░░░░░░░░░░░   22.22 % 
-Python                   12 repos            █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
-JavaScript               10 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
-C++                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
-Swift                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
+C#                       14 repos            █████░░░░░░░░░░░░░░░░░░░░   21.88 % 
+Python                   12 repos            █████░░░░░░░░░░░░░░░░░░░░   18.75 % 
+JavaScript               11 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.19 % 
+C++                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
+Swift                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
 ```
 
 
@@ -215,7 +215,7 @@ Swift                    2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/kingslayerrq/kingslayerrq/main/assets/bar_graph.png)
 
 
- Last Updated on 11/12/2026 09:24:30 UTC
+ Last Updated on 12/12/2026 09:54:19 UTC
 <!--END_SECTION:waka-->
 
 </details>
