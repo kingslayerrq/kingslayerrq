@@ -114,34 +114,34 @@ A full-stack platform for publishing and discovering games: React client, Expres
 
 **🐱 My GitHub Data** 
 
-> 📦 806.9 kB Used in GitHub's Storage 
+> 📦 810.1 kB Used in GitHub's Storage 
  > 
-> 🏆 1,175 Contributions in the Year 2026
+> 🏆 1,325 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
 > 📜 40 Public Repositories 
  > 
-> 🔑 28 Private Repositories 
+> 🔑 29 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1445 commits        ███████░░░░░░░░░░░░░░░░░░   27.18 % 
-🌆 Daytime                1422 commits        ███████░░░░░░░░░░░░░░░░░░   26.75 % 
-🌃 Evening                2026 commits        ██████████░░░░░░░░░░░░░░░   38.11 % 
-🌙 Night                  423 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.96 % 
+🌞 Morning                1481 commits        ███████░░░░░░░░░░░░░░░░░░   27.10 % 
+🌆 Daytime                1467 commits        ███████░░░░░░░░░░░░░░░░░░   26.84 % 
+🌃 Evening                2089 commits        ██████████░░░░░░░░░░░░░░░   38.23 % 
+🌙 Night                  428 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   920 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
-Tuesday                  520 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.78 % 
-Wednesday                719 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.53 % 
-Thursday                 1072 commits        █████░░░░░░░░░░░░░░░░░░░░   20.17 % 
-Friday                   757 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.24 % 
-Saturday                 650 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
-Sunday                   678 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
+Monday                   982 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.97 % 
+Tuesday                  566 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
+Wednesday                745 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.63 % 
+Thursday                 1075 commits        █████░░░░░░░░░░░░░░░░░░░░   19.67 % 
+Friday                   757 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
+Saturday                 650 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.89 % 
+Sunday                   690 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.63 % 
 ```
 
 
@@ -151,28 +151,24 @@ Sunday                   678 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-Python                   8 mins              ████████████████████████░   96.91 % 
-Markdown                 0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.09 % 
+Python                   8 mins              █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Claude Code              4 mins              █████████████░░░░░░░░░░░░   53.41 % 
-VS Code                  3 mins              ███████████░░░░░░░░░░░░░░   43.50 % 
-Rider                    0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.09 % 
+Claude Code              4 mins              ██████████████░░░░░░░░░░░   55.11 % 
+VS Code                  3 mins              ███████████░░░░░░░░░░░░░░   44.89 % 
 
 🐱‍💻 Projects: 
-scratch-2026-12-15-136a7d4 mins              ████████████░░░░░░░░░░░░░   49.42 % 
-robot-grid               3 mins              ████████████░░░░░░░░░░░░░   47.49 % 
-Heritage                 0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.09 % 
+scratch-2026-12-15-136a7d4 mins              █████████████░░░░░░░░░░░░   51.00 % 
+robot-grid               3 mins              ████████████░░░░░░░░░░░░░   49.00 % 
 
 💻 Operating System: 
-Mac                      8 mins              ████████████████████████░   96.91 % 
-Windows                  0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.09 % 
+Mac                      8 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 mins (96.91%)
+⏱ AI Coding Time: 8 mins (100.0%)
 
 ✍️ 199 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
@@ -194,11 +190,11 @@ Fable                    199 lines           ███████████�
 **I Mostly Code in C#** 
 
 ```text
-C#                       14 repos            █████░░░░░░░░░░░░░░░░░░░░   21.88 % 
-Python                   12 repos            █████░░░░░░░░░░░░░░░░░░░░   18.75 % 
-JavaScript               11 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.19 % 
-C++                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
-Swift                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+C#                       14 repos            █████░░░░░░░░░░░░░░░░░░░░   21.54 % 
+JavaScript               12 repos            █████░░░░░░░░░░░░░░░░░░░░   18.46 % 
+Python                   12 repos            █████░░░░░░░░░░░░░░░░░░░░   18.46 % 
+C++                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
+Swift                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
 ```
 
 
@@ -208,7 +204,7 @@ Swift                    2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/kingslayerrq/kingslayerrq/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 21:37:46 UTC
+ Last Updated on 20/12/2026 21:55:21 UTC
 <!--END_SECTION:waka-->
 
 </details>
