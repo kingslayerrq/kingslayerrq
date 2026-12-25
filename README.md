@@ -114,34 +114,34 @@ A full-stack platform for publishing and discovering games: React client, Expres
 
 **🐱 My GitHub Data** 
 
-> 📦 832.2 kB Used in GitHub's Storage 
+> 📦 836.4 kB Used in GitHub's Storage 
  > 
-> 🏆 1,420 Contributions in the Year 2026
+> 🏆 1,549 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 41 Public Repositories 
+> 📜 42 Public Repositories 
  > 
-> 🔑 31 Private Repositories 
+> 🔑 32 Private Repositories 
  > 
-**I'm an Early 🐤** 
+**I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1518 commits        ███████░░░░░░░░░░░░░░░░░░   27.32 % 
-🌆 Daytime                1488 commits        ███████░░░░░░░░░░░░░░░░░░   26.78 % 
-🌃 Evening                2119 commits        ██████████░░░░░░░░░░░░░░░   38.13 % 
-🌙 Night                  432 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.77 % 
+🌞 Morning                1526 commits        █████░░░░░░░░░░░░░░░░░░░░   20.66 % 
+🌆 Daytime                1506 commits        █████░░░░░░░░░░░░░░░░░░░░   20.39 % 
+🌃 Evening                3448 commits        ████████████░░░░░░░░░░░░░   46.68 % 
+🌙 Night                  907 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.28 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   991 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
-Tuesday                  624 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.23 % 
-Wednesday                762 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.71 % 
-Thursday                 1083 commits        █████░░░░░░░░░░░░░░░░░░░░   19.49 % 
-Friday                   757 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.62 % 
-Saturday                 650 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.70 % 
-Sunday                   690 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
+Monday                   991 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
+Tuesday                  624 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
+Wednesday                762 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
+Thursday                 2412 commits        ████████░░░░░░░░░░░░░░░░░   32.65 % 
+Friday                   1258 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
+Saturday                 650 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.80 % 
+Sunday                   690 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.34 % 
 ```
 
 
@@ -172,11 +172,11 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in C#** 
 
 ```text
-C#                       14 repos            █████░░░░░░░░░░░░░░░░░░░░   21.21 % 
-JavaScript               12 repos            █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
-C++                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
-HTML                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
-Swift                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+C#                       14 repos            █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
+JavaScript               12 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
+C++                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
+Rust                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
+HTML                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
 ```
 
 
@@ -186,7 +186,7 @@ Swift                    2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/kingslayerrq/kingslayerrq/main/assets/bar_graph.png)
 
 
- Last Updated on 24/12/2026 23:14:02 UTC
+ Last Updated on 25/12/2026 23:12:48 UTC
 <!--END_SECTION:waka-->
 
 </details>
